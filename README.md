@@ -1,0 +1,2 @@
+# joisbeltrader
+trader concistente
